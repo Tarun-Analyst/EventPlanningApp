@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EventPlanning.DAL/EventPlanning.DAL.csproj" />
+  <Project Path="EventPlanning.Web/EventPlanning.Web.csproj" />
+</Solution>

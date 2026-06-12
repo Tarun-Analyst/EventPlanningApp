@@ -1,0 +1,71 @@
+@model List<EventPlanning.Web.Models.EventModel>
+
+@{
+    ViewBag.Title = "All Events";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">📅 Event List</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">@ViewBag.Error</div>
+    }
+
+    <!-- Search Bar -->
+    <form method="get" asp-action="GetEventList" class="mb-3">
+        <div class="input-group">
+            <input type="text" name="searchTerm" value="@ViewBag.SearchTerm"
+                   class="form-control" placeholder="Search by name, location or type..." />
+            <button class="btn btn-primary" type="submit">Search</button>
+            <a class="btn btn-secondary" href="/Event/GetEventList">Clear</a>
+        </div>
+    </form>
+
+    <a class="btn btn-success mb-3" href="/Event/CreateEvent">+ Add New Event</a>
+
+    <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Location</th>
+                <th>Type</th>
+                <th>Budget</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Any())
+            {
+                @foreach (var ev in Model)
+                {
+                    <tr>
+                        <td>@ev.EventId</td>
+                        <td>@ev.Name</td>
+                        <td>@ev.Date.ToString("dd MMM yyyy")</td>
+                        <td>@ev.Location</td>
+                        <td>@ev.Type</td>
+                        <td>@ev.Budget.ToString("C")</td>
+                        <td>
+                            <a class="btn btn-warning btn-sm"
+                               href="/Event/EditEvent/@ev.EventId">Edit</a>
+                        </td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="7" class="text-center">No events found.</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,14 @@
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/bin/Debug/net10.0/EventPlanning.DAL.deps.json
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/bin/Debug/net10.0/EventPlanning.DAL.runtimeconfig.json
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/bin/Debug/net10.0/EventPlanning.DAL.dll
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/bin/Debug/net10.0/EventPlanning.DAL.pdb
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.csproj.AssemblyReference.cache
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.AssemblyInfoInputs.cache
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.AssemblyInfo.cs
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.csproj.CoreCompileInputs.cache
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.dll
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/refint/EventPlanning.DAL.dll
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.pdb
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/EventPlanning.DAL.genruntimeconfig.cache
+/Users/tarun/Desktop/Csharp Learn/EventPlanningApp/EventPlanningApp/EventPlanning.DAL/obj/Debug/net10.0/ref/EventPlanning.DAL.dll

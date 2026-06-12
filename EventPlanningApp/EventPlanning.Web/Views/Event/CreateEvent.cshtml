@@ -1,0 +1,51 @@
+@model EventPlanning.Web.Models.EventModel
+
+@{
+    ViewBag.Title = "Create Event";
+}
+
+<div class="container mt-4">
+    <h2>➕ Create New Event</h2>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">@ViewBag.Error</div>
+    }
+
+    <form asp-action="CreateEvent" method="post">
+        @Html.AntiForgeryToken()
+
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label"></label>
+            <input asp-for="Name" class="form-control" placeholder="Enter event name" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Date" class="form-label"></label>
+            <input asp-for="Date" type="date" class="form-control" />
+            <span asp-validation-for="Date" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Location" class="form-label"></label>
+            <input asp-for="Location" class="form-control" placeholder="Enter location" />
+            <span asp-validation-for="Location" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Type" class="form-label"></label>
+            <input asp-for="Type" class="form-control" placeholder="e.g. Conference, Wedding" />
+            <span asp-validation-for="Type" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Budget" class="form-label"></label>
+            <input asp-for="Budget" class="form-control" placeholder="Enter budget" />
+            <span asp-validation-for="Budget" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-success">Save Event</button>
+        <a href="/Event/GetEventList" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
